@@ -8,7 +8,7 @@ cnum = 0
 while q:
     try:
         q = int(input("输入0则退出游戏，输入任意字符继续游戏："))
-    except Exception as f:
+    except ValueError as f:
         print("游戏继续！")
     if q == 0:
         q = False
