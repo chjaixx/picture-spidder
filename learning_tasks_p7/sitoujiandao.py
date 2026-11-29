@@ -20,9 +20,21 @@ while q:
             cpu = random.choice(li)
             if you == cpu:
                 print("平局噢")
-
+                print(f"你当前分数为：{num}，人机当前分数为{cnum}")
             elif nod[you] == cpu:
-                print("你输了")
+                if num >= 1:
+                    num -= 1
+                    print("你输了，扣你一分")
 
+                else:
+                    print("你个菜鸡连分都没有，扣都扣不了😅😅😅")
+                cnum += 1
+                print(f"你当前分数为：{num}，人机当前分数为{cnum}")
             else:
                 print("让你赢了加一分🎉")
+                num += 1
+                if cnum >= 1:
+                    cnum -= 1
+                else:
+                    print("你忍心不给我点分吗lol，都没得扣的了")
+                print(f"你当前分数为：{num}，人机当前分数为{cnum}")
